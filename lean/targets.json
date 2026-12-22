@@ -9,5 +9,34 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-075320-9BF1-LimitingTwoColorPartitionSeriesCongruenceModuloFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "49fcffcef5e94f0931f3f3da318013cafc05edba064828e5bf0594680e20412c",
+      "source": {
+        "revision": "51517feb67f73dcf6a6aa1b48d466fd723b0805c",
+        "path": "README.md",
+        "sha256": "ce70965f7b377b437c3a8b58d18f3cfe7a09f59490431be5b3a0d430cd66696f",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 3, first congruence",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui conjectured this congruence in 2026 as Conjecture 1 in Section 10 of version 2 of arXiv 2410.14190 and recall it in Remark 3 of the selected edition. Koustav Banerjee, Kathrin Bringmann and Mohamed El Bachraoui proved it as Theorem 1.4 of arXiv 2604.02239 by relating the series to the mock theta function omega and to a second order mock theta function of McIntosh."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$, the limit as $k\\to\\infty$ of the two-color partition series $C_k(q)$. Then $c(8n+4)\\equiv0\\pmod 4$ for every $n\\ge0$.",
+          "title": "Congruence modulo four for every eighth coefficient of the limiting two-color partition series",
+          "value": "A formal proof would check a Ramanujan-type congruence for the limiting two-color partition counts whose written proof passes through mock theta functions."
+        },
+        "zh": {
+          "statement": "设 $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$，即双色划分级数 $C_k(q)$ 当 $k\\to\\infty$ 时的极限。则对每个 $n\\ge0$ 有 $c(8n+4)\\equiv0\\pmod 4$。",
+          "title": "极限双色划分级数每隔八项系数的模四同余",
+          "value": "形式化证明将检验极限双色划分计数的一个拉马努金型同余，其书面证明需借助模拟 theta 函数。"
+        }
+      }
+    }
+  }
 }
